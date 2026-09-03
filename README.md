@@ -185,6 +185,7 @@ Possible future enhancements:
 ---
 
 # 👨‍💻 Author
+Soni Maurya
 
 Developed as an **AI/ML project for student analytics and coaching institute platforms**.
 
